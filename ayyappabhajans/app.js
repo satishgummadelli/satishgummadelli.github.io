@@ -132,9 +132,12 @@ window.addEventListener("scroll", () => {
 }, {passive: true});
 
 async function setup() {
-  const result = await fetch("./songs/catalog.json");
+  const result = await fetch("./songs/catalog.json?v=4", {cache: "no-cache"});
   if (!result.ok) throw Error("Catalog unavailable");
-  songs = await result.json();
+  songs = (await result.json()).map(item => ({
+    ...item,
+    verses: Array.isArray(item.verses) && item.verses.length ? item.verses : [{start: 0}]
+  }));
   song = songs.find(item => item.id === params.get("song")) ?? songs[0];
   render();
   if (!roomId) { if (rehearsal) el("start").textContent = "Start rehearsal"; report(""); return; }
@@ -218,4 +221,12 @@ el("share").addEventListener("click", async () => {
     report("Copy the song link below.");
   }
 });
-setup().catch(() => report("Couldn’t load the songs or connect to the room."));
+setup().catch(error => {
+  console.error("Ayyappa Bhajans:", error);
+  if (song) {
+    report("Couldn’t connect to the room. You can still read the lyrics below.");
+    el("sheet").hidden = false;
+  } else {
+    report("Couldn’t load the songs. Please reload and try again.");
+  }
+});
