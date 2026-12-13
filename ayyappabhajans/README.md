@@ -31,3 +31,8 @@ open the shared URL in a second browser. Try different scripts in each.
 
 Firebase authenticates browsers anonymously. Database rules allow only the
 creator's account to change the active song. Firebase quotas apply.
+
+In a live room, the lead's scroll position follows verse boundaries. A follower
+who changes script stays on the shared verse. To rehearse without a Firebase
+project, open `/ayyappabhajans/?rehearsal=1` and use the shared room link in a
+second tab of the same browser. Cross-device scroll following needs Firebase.

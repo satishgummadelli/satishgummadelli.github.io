@@ -4,6 +4,7 @@ const el = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);
 const roomId = params.get("room");
 const wantsControl = params.get("lead") === "1";
+const rehearsal = !isLiveConfigured && params.get("rehearsal") === "1";
 const labels = {
   en: { lead: "Ayyappa Swamulu", devotees: "Devotees", together: "Together" },
   te: { lead: "అయ్యప్ప స్వాములు", devotees: "భక్తులు", together: "కలిసి" }
@@ -13,6 +14,7 @@ let language = params.has("lang") ? (params.get("lang") === "te" ? "te" : "en")
 let songs, song, connection, state;
 let writing = false;
 let initialized = false;
+let scrollTimer;
 const mayControl = () => Boolean(wantsControl && state && state.owner === connection?.owner);
 
 function cue(role) {
@@ -46,7 +48,7 @@ function render() {
   el("song").disabled = writing;
   el("song").replaceChildren(...songs.map(item => new Option(item.title[language], item.id)));
   el("song").value = song.id;
-  el("start").hidden = !isLiveConfigured || Boolean(roomId);
+  el("start").hidden = (!isLiveConfigured && !rehearsal) || Boolean(roomId);
   el("share").hidden = Boolean(roomId && !controller);
   el("sheet").hidden = Boolean(roomId && !state && !params.get("song"));
   el("title").textContent = song.title[language];
@@ -62,6 +64,7 @@ function render() {
   el("lyrics").replaceChildren(...song.verses.map((verse, index) => {
     const block = document.createElement("section");
     block.className = "verse";
+    block.id = "verse-" + verse.start;
     if (verse.title) {
       const heading = document.createElement("h2");
       heading.textContent = verse.title[language];
@@ -82,19 +85,51 @@ function report(message) {
   el("status").textContent = message;
 }
 
+function followVerse() {
+  if (!state) return;
+  const verse = song.verses.findLast(item => item.start <= state.line);
+  if (verse?.start) el("verse-" + verse.start)?.scrollIntoView({block: "start"});
+  else window.scrollTo(0, 0);
+}
+
 function receive(value) {
   const target = songs.find(item => item.id === value?.song);
   if (!target) {
     report("Waiting for the lead to select a song…");
     return;
   }
-  const changed = target !== song;
+  if (!Number.isInteger(value.line) || !target.lines[value.line]) return;
+  const changed = !state || target !== song;
+  const moved = state?.line !== value.line;
   state = value;
   song = target;
   report("");
-  render();
-  if (changed && !mayControl()) window.scrollTo(0, 0);
+  if (changed) render();
+  if (mayControl()) {
+    if (changed) followVerse();
+  } else if (changed || moved) followVerse();
 }
+
+async function send(songId, line) {
+  const update = {owner: connection.owner, song: songId, line};
+  await connection.write(update);
+  if (rehearsal) receive(update);
+}
+
+window.addEventListener("scroll", () => {
+  if (!mayControl() || writing) return;
+  clearTimeout(scrollTimer);
+  scrollTimer = setTimeout(async () => {
+    if (!mayControl() || writing) return;
+    const readingEdge = document.querySelector("header").getBoundingClientRect().bottom + 36;
+    const current = song.verses.findLast(verse =>
+      el("verse-" + verse.start)?.getBoundingClientRect().top <= readingEdge);
+    const start = current?.start ?? 0;
+    if (start === state.line) return;
+    try { await send(song.id, start); }
+    catch { report("Couldn’t send the scroll position. Check your connection."); }
+  }, 160);
+}, {passive: true});
 
 async function setup() {
   const result = await fetch("./songs/catalog.json");
@@ -102,12 +137,12 @@ async function setup() {
   songs = await result.json();
   song = songs.find(item => item.id === params.get("song")) ?? songs[0];
   render();
-  if (!roomId) { report(""); return; }
+  if (!roomId) { if (rehearsal) el("start").textContent = "Start rehearsal"; report(""); return; }
   if (!/^[a-f0-9]{32}$/.test(roomId)) {
     report("This room link is invalid.");
     return;
   }
-  if (!isLiveConfigured) {
+  if (!isLiveConfigured && !rehearsal) {
     report("Live song updates are unavailable. The shared song is shown below.");
     return;
   }
@@ -116,7 +151,7 @@ async function setup() {
   connection.watch(async value => {
     if (!value && wantsControl && !initialized) {
       initialized = true;
-      try { await connection.write({ owner: connection.owner, song: song.id, line: 0 }); }
+      try { await send(song.id, 0); }
       catch { report("Couldn’t start the live room. You can still share the song from the library."); }
       return;
     }
@@ -131,7 +166,7 @@ for (const [id, script] of [["english", "en"], ["telugu", "te"]]) {
     const url = new URL(location.href);
     url.searchParams.set("lang", script);
     history.replaceState(null, "", url);
-    if (song) render();
+    if (song) { render(); if (state && !mayControl()) followVerse(); }
   });
 }
 el("song").addEventListener("change", async () => {
@@ -139,9 +174,10 @@ el("song").addEventListener("change", async () => {
   if (!target) return;
   if (roomId) {
     if (!mayControl() || writing) return;
+    clearTimeout(scrollTimer);
     writing = true;
     render();
-    try { await connection.write({ owner: connection.owner, song: target.id, line: 0 }); }
+    try { await send(target.id, 0); }
     catch { report("Couldn’t update the live song. Try again."); }
     finally { writing = false; render(); }
   } else {
@@ -155,12 +191,17 @@ el("song").addEventListener("change", async () => {
   }
 });
 el("start").addEventListener("click", () => {
-  location.search = new URLSearchParams({room: newId(), lead: "1", song: song.id, lang: language});
+  const room = new URLSearchParams({room: newId(), lead: "1", song: song.id, lang: language});
+  if (rehearsal) room.set("rehearsal", "1");
+  location.search = room;
 });
 el("share").addEventListener("click", async () => {
   const url = new URL(location.href);
   url.search = new URLSearchParams({song: song.id});
-  if (mayControl()) url.searchParams.set("room", roomId);
+  if (mayControl()) {
+    url.searchParams.set("room", roomId);
+    if (rehearsal) url.searchParams.set("rehearsal", "1");
+  }
   try {
     if (navigator.share) {
       await navigator.share({ title: song.title[language], url: url.href });
