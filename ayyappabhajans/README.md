@@ -1,9 +1,8 @@
 # Ayyappa Bhajans
 
-GitHub Pages serves this folder at `/ayyappabhajans/`. Select a song and tap
-**Share song** to send a direct link. The recipient opens that song and chooses
-Telugu script or English-letter pronunciation. Links to individual songs work
-with GitHub Pages alone. Share a new song link when the selection changes.
+GitHub Pages serves this folder at `/ayyappabhajans/`. Tap
+**Share Now Singing** once to send the homepage link. The homepage follows the
+current selection and each reader chooses Telugu script or English-letter pronunciation.
 
 The song catalogue pairs both scripts and keeps verse starts and singer cues.
 The bilingual PDFs are retained in `songs/`. The mobile reader displays lyrics
@@ -12,7 +11,7 @@ directly on the page.
 ## Test locally
 
 Run `python3 -m http.server 8000` from the repository root, then open
-`http://localhost:8000/ayyappabhajans/`. Select a song, use **Share song**, and
+`http://localhost:8000/ayyappabhajans/`. Use **Share Now Singing** and
 open the shared URL in a second browser. Try different scripts in each.
 
 ## Enable automatic song changes on a shared live link
@@ -25,7 +24,7 @@ open the shared URL in a second browser. Try different scripts in each.
 3. Enter the public Firebase web app configuration in `firebase-config.js`,
    including the exact `databaseURL`. Add the GitHub Pages domain to Firebase
    Authentication's authorized domains if required.
-4. Publish the site, choose **Start live room**, then use **Share song**. Test
+4. Publish the site, choose **Start live room**, then use **Share Now Singing**. Test
    with a separate phone. Keep the lead URL private. The lead changes only the
    active song, and each viewer reads the full lyrics in their chosen script.
 
@@ -43,5 +42,5 @@ Open `/ayyappabhajans/admin/` on your phone while signed into GitHub as the
 Gist owner. Copy a song ID, open the linked Gist editor, paste it as the only
 line in `now-singing.txt`, and save. The song ID is publicly readable via its
 link, and the owner's GitHub account controls edits. The homepage checks the
-setting every 20 seconds. Shared song links remain pinned to the named song
-and offer the two script choices.
+setting every 20 seconds. The permanent homepage link follows the current choice.
+Older song-specific links still open the song named in the URL.
