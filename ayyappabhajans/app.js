@@ -8,55 +8,73 @@ const labels = {
   en: { lead: "Ayyappa Swamulu", devotees: "Devotees", together: "Together" },
   te: { lead: "అయ్యప్ప స్వాములు", devotees: "భక్తులు", together: "కలిసి" }
 };
-let language = params.get("lang") === "te" || (!params.has("lang") && localStorage.getItem("bhakti-script") === "te") ? "te" : "en";
-let songs, song, line = 0, connection, state;
+let language = params.has("lang") ? (params.get("lang") === "te" ? "te" : "en")
+  : (localStorage.getItem("bhakti-script") === "te" ? "te" : "en");
+let songs, song, connection, state;
 let writing = false;
 let initialized = false;
-const mayControl = () => wantsControl && state?.owner === connection?.owner && Boolean(state);
+const mayControl = () => Boolean(wantsControl && state && state.owner === connection?.owner);
 
-function lyricContent(container, row) {
-  const role = document.createElement("span");
-  role.className = "role";
-  role.textContent = labels[language][row.role];
-  container.dataset.role = row.role;
-  container.lang = language;
-  container.replaceChildren(role, document.createTextNode(row[language]));
+function cue(role) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("viewBox", "0 0 29 16");
+  svg.setAttribute("class", "cue");
+  svg.setAttribute("aria-hidden", "true");
+  const people = role === "lead" ? [[6, 5]] : role === "devotees"
+    ? [[4, 7], [12, 5], [20, 7]] : [[3, 5], [12, 7], [19, 5], [26, 7]];
+  for (const [x, y] of people) {
+    const head = document.createElementNS(svg.namespaceURI, "circle");
+    head.setAttribute("cx", x);
+    head.setAttribute("cy", y);
+    head.setAttribute("r", "1.8");
+    head.setAttribute("fill", "currentColor");
+    const shoulders = document.createElementNS(svg.namespaceURI, "path");
+    shoulders.setAttribute("d", `M${x-2.6} ${y+6} Q${x} ${y+1.1} ${x+2.6} ${y+6}`);
+    shoulders.setAttribute("stroke", "currentColor");
+    shoulders.setAttribute("fill", "none");
+    shoulders.setAttribute("stroke-width", "1.3");
+    svg.append(head, shoulders);
+  }
+  return svg;
 }
 
 function render() {
   const controller = mayControl();
-  const following = Boolean(roomId);
   el("english").setAttribute("aria-pressed", String(language === "en"));
   el("telugu").setAttribute("aria-pressed", String(language === "te"));
-  el("headline").textContent = language === "te" ? "అయ్యప్ప భజనలు" : "Ayyappa Bhajans";
-  el("headline").lang = language;
-  el("title").textContent = song.title[language];
-  el("title").lang = language;
-  el("pdf").href = "./songs/" + encodeURIComponent(song.pdf);
-  el("pdf").hidden = false;
-  el("song-picker").hidden = following && !controller;
+  el("song-picker").hidden = Boolean(roomId && !controller);
   el("song").disabled = writing;
   el("song").replaceChildren(...songs.map(item => new Option(item.title[language], item.id)));
   el("song").value = song.id;
-  el("controls").hidden = !controller;
-  el("previous").disabled = writing || line === 0;
-  el("next").disabled = writing || line === song.lines.length - 1;
-  el("position").textContent = (line + 1) + " / " + song.lines.length;
-  el("share").hidden = !controller;
-  el("current").hidden = !state;
-  if (state) lyricContent(el("current"), song.lines[line]);
-  el("lyrics").replaceChildren(...song.lines.map((row, index) => {
-    const item = document.createElement("li");
-    if (state && index === line) item.setAttribute("aria-current", "step");
-    if (controller) {
-      const jump = document.createElement("button");
-      jump.type = "button";
-      jump.disabled = writing;
-      lyricContent(jump, row);
-      jump.addEventListener("click", () => update(song, index));
-      item.append(jump);
-    } else lyricContent(item, row);
+  el("start").hidden = !isLiveConfigured || Boolean(roomId);
+  el("share").hidden = Boolean(roomId && !controller);
+  el("sheet").hidden = Boolean(roomId && !state && !params.get("song"));
+  el("title").textContent = song.title[language];
+  document.title = song.title[language] + " | Ayyappa Bhajans";
+  el("sheet").lang = language;
+  const roles = Object.keys(labels[language]).filter(role => song.lines.some(row => row.role === role));
+  el("legend").replaceChildren(...roles.map(role => {
+    const item = document.createElement("span");
+    item.dataset.role = role;
+    item.append(cue(role), document.createTextNode(labels[language][role]));
     return item;
+  }));
+  el("lyrics").replaceChildren(...song.verses.map((verse, index) => {
+    const block = document.createElement("section");
+    block.className = "verse";
+    if (verse.title) {
+      const heading = document.createElement("h2");
+      heading.textContent = verse.title[language];
+      block.append(heading);
+    }
+    for (const row of song.lines.slice(verse.start, song.verses[index + 1]?.start ?? song.lines.length)) {
+      const item = document.createElement("p");
+      item.className = "lyric";
+      item.dataset.role = row.role;
+      item.append(cue(row.role), document.createTextNode(row[language]));
+      block.append(item);
+    }
+    return block;
   }));
 }
 
@@ -64,34 +82,18 @@ function report(message) {
   el("status").textContent = message;
 }
 
-async function update(target, index) {
-  if (!mayControl() || writing || index < 0 || index >= target.lines.length) return;
-  writing = true;
-  render();
-  try {
-    const value = { owner: connection.owner, song: target.id, line: index };
-    await connection.write(value);
-    if (!isLiveConfigured) receive(value);
-  } catch {
-    report("Couldn’t send the update. Check your connection and try again.");
-  } finally {
-    writing = false;
-    render();
-  }
-}
-
 function receive(value) {
   const target = songs.find(item => item.id === value?.song);
-  if (!target || !Number.isInteger(value.line) || !target.lines[value.line]) {
-    report("Waiting for the lead singer to start this room…");
+  if (!target) {
+    report("Waiting for the lead to select a song…");
     return;
   }
+  const changed = target !== song;
   state = value;
   song = target;
-  line = value.line;
-  el("mode").textContent = mayControl() ? "Lead singer controls" : "Following the lead singer";
-  report(isLiveConfigured ? "Live room · line " + (line + 1) : "Same-browser rehearsal · line " + (line + 1));
+  report("");
   render();
+  if (changed && !mayControl()) window.scrollTo(0, 0);
 }
 
 async function setup() {
@@ -100,35 +102,26 @@ async function setup() {
   songs = await result.json();
   song = songs.find(item => item.id === params.get("song")) ?? songs[0];
   render();
-  if (!roomId) {
-    report(isLiveConfigured ? "Start a room to share the active line." : "Rehearse in two tabs on this browser. Live phone syncing needs Firebase setup.");
-    el("start").textContent = isLiveConfigured ? "Start live room" : "Start rehearsal";
-    el("start").hidden = false;
+  if (!roomId) { report(""); return; }
+  if (!/^[a-f0-9]{32}$/.test(roomId)) {
+    report("This room link is invalid.");
     return;
   }
-  if (!/^[a-f0-9]{32}$/.test(roomId)) {
-    report("Invalid room link. Open the song library to start a new room.");
+  if (!isLiveConfigured) {
+    report("Live song updates are unavailable. The shared song is shown below.");
     return;
   }
   report("Connecting to the room…");
-  const share = new URL(location.href);
-  share.search = new URLSearchParams({room: roomId}).toString();
-  el("room-link").value = share.href;
   connection = await openRoom(roomId, wantsControl);
   connection.watch(async value => {
     if (!value && wantsControl && !initialized) {
       initialized = true;
-      try {
-        const initial = { owner: connection.owner, song: song.id, line: 0 };
-        await connection.write(initial);
-        if (!isLiveConfigured) receive(initial);
-      } catch {
-        report("Couldn’t create the room. Check Firebase configuration and database rules.");
-      }
+      try { await connection.write({ owner: connection.owner, song: song.id, line: 0 }); }
+      catch { report("Couldn’t start the live room. You can still share the song from the library."); }
       return;
     }
     receive(value);
-  }, () => report("Couldn’t join the room. Check the connection or ask the lead for a fresh link."));
+  }, () => report("Couldn’t connect to the live room."));
 }
 
 for (const [id, script] of [["english", "en"], ["telugu", "te"]]) {
@@ -141,23 +134,47 @@ for (const [id, script] of [["english", "en"], ["telugu", "te"]]) {
     if (song) render();
   });
 }
-el("song").addEventListener("change", () => {
-  const nextSong = songs.find(item => item.id === el("song").value);
-  if (roomId) update(nextSong, 0);
-  else { song = nextSong; line = 0; render(); }
+el("song").addEventListener("change", async () => {
+  const target = songs.find(item => item.id === el("song").value);
+  if (!target) return;
+  if (roomId) {
+    if (!mayControl() || writing) return;
+    writing = true;
+    render();
+    try { await connection.write({ owner: connection.owner, song: target.id, line: 0 }); }
+    catch { report("Couldn’t update the live song. Try again."); }
+    finally { writing = false; render(); }
+  } else {
+    song = target;
+    const url = new URL(location.href);
+    url.searchParams.set("song", song.id);
+    history.replaceState(null, "", url);
+    report("");
+    render();
+    window.scrollTo(0, 0);
+  }
 });
 el("start").addEventListener("click", () => {
   location.search = new URLSearchParams({room: newId(), lead: "1", song: song.id, lang: language});
 });
-el("previous").addEventListener("click", () => update(song, line - 1));
-el("next").addEventListener("click", () => update(song, line + 1));
-el("copy").addEventListener("click", async () => {
+el("share").addEventListener("click", async () => {
+  const url = new URL(location.href);
+  url.search = new URLSearchParams({song: song.id});
+  if (mayControl()) url.searchParams.set("room", roomId);
   try {
-    await navigator.clipboard.writeText(el("room-link").value);
-    report("Devotee link copied.");
-  } catch {
-    el("room-link").select();
-    report("Select and copy the devotee link.");
+    if (navigator.share) {
+      await navigator.share({ title: song.title[language], url: url.href });
+      return;
+    }
+    await navigator.clipboard.writeText(url.href);
+    report("Song link copied.");
+  } catch (error) {
+    if (error.name === "AbortError") return;
+    const input = el("share-link");
+    input.hidden = false;
+    input.value = url.href;
+    input.select();
+    report("Copy the song link below.");
   }
 });
-setup().catch(() => report("Couldn’t load the songs or connect to the room. Check your connection and configuration."));
+setup().catch(() => report("Couldn’t load the songs or connect to the room."));

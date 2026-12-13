@@ -1,37 +1,33 @@
 # Ayyappa Bhajans
 
-GitHub Pages serves this folder at `/ayyappabhajans/` alongside the existing blog.
-No build step is needed. The three songs, their line-by-line singing cues, both
-scripts, and their bilingual PDFs are in `songs/`.
+GitHub Pages serves this folder at `/ayyappabhajans/`. Select a song and tap
+**Share song** to send a direct link. The recipient opens that song and chooses
+Telugu script or English-letter pronunciation. Links to individual songs work
+with GitHub Pages alone. Share a new song link when the selection changes.
 
-## Try it locally
+The song catalogue pairs both scripts and keeps verse starts and singer cues.
+The bilingual PDFs are retained in `songs/`. The mobile reader displays lyrics
+directly on the page.
 
-From the repository root, run `python3 -m http.server 8000` and open
-`http://localhost:8000/ayyappabhajans/`. Click **Start rehearsal**, then copy
-the devotee link into a separate tab in the same browser. Choose different scripts
-in the two tabs and use **Next**, **Previous**, the song selector or any lyric line
-in the lead tab. The rehearsal works in one browser and is intended for local
-testing. Use Firebase for separate phones or browsers.
+## Test locally
 
-## Enable live rooms on phones
+Run `python3 -m http.server 8000` from the repository root, then open
+`http://localhost:8000/ayyappabhajans/`. Select a song, use **Share song**, and
+open the shared URL in a second browser. Try different scripts in each.
+
+## Enable automatic song changes on a shared live link
 
 1. Create a Firebase project on the Spark plan, register a web app and enable
    **Authentication → Sign-in method → Anonymous**.
-2. Create a **Realtime Database** in locked mode. Publish the contents of
-   `database.rules.json` in its Rules tab. For a shared Firebase project, merge
-   the `ayyappaBhajans` branch into the existing rules.
-3. Enter the Firebase web app configuration in `firebase-config.js`, including
-   the exact `databaseURL` from Realtime Database. Use the public web client
-   configuration only. Add your GitHub Pages domain under Authentication's
-   authorized domains if required by your project settings.
-4. Publish this folder from the site's existing GitHub Pages branch. Open
-   `https://satishgummadelli.github.io/ayyappabhajans/`, start a live room,
-   and open the devotee link on a second device. Verify both song selection
-   and line changes with different scripts selected.
+2. Create a **Realtime Database** in locked mode and publish
+   `database.rules.json`. If sharing an existing database, merge its
+   `ayyappaBhajans` branch into the current rules.
+3. Enter the public Firebase web app configuration in `firebase-config.js`,
+   including the exact `databaseURL`. Add the GitHub Pages domain to Firebase
+   Authentication's authorized domains if required.
+4. Publish the site, choose **Start live room**, then use **Share song**. Test
+   with a separate phone. Keep the lead URL private. The lead changes only the
+   active song, and each viewer reads the full lyrics in their chosen script.
 
-The devotee link is read-only for other signed-in browser sessions. Firebase
-authenticates browsers anonymously, and the database allows only the creator's
-anonymous account to update the room. The shareable link contains a randomly
-generated room ID. Keep the lead tab's own URL for resuming on the same
-browser and keep using that browser profile so it retains the anonymous account.
-Spark usage is subject to Firebase's quotas.
+Firebase authenticates browsers anonymously. Database rules allow only the
+creator's account to change the active song. Firebase quotas apply.

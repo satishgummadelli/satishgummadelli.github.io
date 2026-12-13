@@ -4,35 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ayyappa Bhajans</title>
-<link rel="stylesheet" href="./style.css">
-<script type="module" src="./app.js"></script>
+<link rel="stylesheet" href="./style.css?v=2">
+<script type="module" src="./app.js?v=2"></script>
 </head>
 <body>
-<header><div class="wrap bar"><a href="./">Ayyappa Bhajans <span lang="te">అయ్యప్ప భజనలు</span></a>
-<div class="languages" aria-label="Lyrics script" role="group">
-<button id="english" type="button" aria-pressed="true">English letters</button>
-<button id="telugu" lang="te" type="button" aria-pressed="false">తెలుగు</button></div></div></header>
+<header><div class="wrap bar">
+<a class="brand" href="./">Ayyappa Bhajans</a>
+<div aria-label="Lyrics script" role="group">
+<button id="telugu" lang="te" type="button" aria-pressed="false">తెలుగు</button>
+<button id="english" type="button" aria-pressed="true">English</button>
+</div></div></header>
 <main class="wrap">
-<h1 id="headline">Ayyappa Bhajans</h1>
-<section class="room" aria-label="Singing room">
-<div class="bar"><div><strong id="mode">Song library</strong><p id="status" aria-live="polite">Loading songs…</p></div>
-<button id="start" type="button" hidden>Start live room</button></div>
-<div id="share" class="share" hidden>
-<label for="room-link">Devotee link</label><input id="room-link" readonly><button type="button" id="copy">Copy link</button>
+<div class="tools bar">
+<label id="song-picker" for="song">Choose song <select id="song"></select></label>
+<button id="start" type="button" hidden>Start live room</button>
+<button id="share" type="button" hidden>Share song</button>
 </div>
-</section>
-<section class="reader" aria-label="Lyrics">
-<div class="bar"><label id="song-picker" for="song">Song <select id="song"></select></label>
-<a id="pdf" hidden>Open bilingual PDF</a></div>
-<h2 id="title"></h2>
-<div id="controls" class="bar controls" hidden>
-<button type="button" id="previous">← Previous</button>
-<span id="position"></span>
-<button type="button" id="next">Next →</button>
-</div>
-<div id="current" class="current" aria-live="polite" hidden></div>
-<ol id="lyrics"></ol>
-</section>
+<p id="status" role="status">Loading songs…</p>
+<input id="share-link" aria-label="Link to copy" readonly hidden>
+<article class="sheet" id="sheet" hidden>
+<h1 id="title"></h1>
+<div class="legend" id="legend"></div>
+<div id="lyrics"></div>
+</article>
 </main>
-<noscript>Enable JavaScript to read the lyrics and join singing rooms.</noscript>
+<noscript>Enable JavaScript to read the lyrics.</noscript>
 </body></html>

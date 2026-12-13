@@ -347,6 +347,78 @@
         "role": "devotees",
         "en": "Thiruvamruthamu Swaamikki"
       }
+    ],
+    "verses": [
+      {
+        "start": 0,
+        "title": {
+          "en": "Pallavi",
+          "te": "పల్లవి"
+        }
+      },
+      {
+        "start": 4
+      },
+      {
+        "start": 8
+      },
+      {
+        "start": 17
+      },
+      {
+        "start": 21,
+        "title": {
+          "en": "Charanam",
+          "te": "చరణం"
+        }
+      },
+      {
+        "start": 25
+      },
+      {
+        "start": 29
+      },
+      {
+        "start": 31
+      },
+      {
+        "start": 33
+      },
+      {
+        "start": 36
+      },
+      {
+        "start": 40
+      },
+      {
+        "start": 44
+      },
+      {
+        "start": 48
+      },
+      {
+        "start": 50
+      },
+      {
+        "start": 52,
+        "title": {
+          "en": "Ending",
+          "te": "ముగింపు"
+        }
+      },
+      {
+        "start": 56
+      },
+      {
+        "start": 60,
+        "title": {
+          "en": "Closing refrain",
+          "te": "ముగింపు పల్లవి"
+        }
+      },
+      {
+        "start": 64
+      }
     ]
   },
   {
@@ -807,6 +879,54 @@
         "en": "Vael Vael Murugaa!",
         "role": "devotees"
       }
+    ],
+    "verses": [
+      {
+        "start": 0
+      },
+      {
+        "start": 4
+      },
+      {
+        "start": 8
+      },
+      {
+        "start": 10
+      },
+      {
+        "start": 12
+      },
+      {
+        "start": 14
+      },
+      {
+        "start": 22
+      },
+      {
+        "start": 26
+      },
+      {
+        "start": 30
+      },
+      {
+        "start": 36
+      },
+      {
+        "start": 40
+      },
+      {
+        "start": 48,
+        "title": {
+          "en": "Vael Vael Murugaa",
+          "te": "వేల్ వేల్ మురుగా"
+        }
+      },
+      {
+        "start": 62
+      },
+      {
+        "start": 76
+      }
     ]
   },
   {
@@ -1056,6 +1176,35 @@
         "role": "devotees",
         "en": "Manikanthudekkinaadu andaala pallaki",
         "te": "మణికంఠుడెక్కినాడు అందాల పల్లకి"
+      }
+    ],
+    "verses": [
+      {
+        "start": 0
+      },
+      {
+        "start": 4
+      },
+      {
+        "start": 11
+      },
+      {
+        "start": 15
+      },
+      {
+        "start": 22
+      },
+      {
+        "start": 26
+      },
+      {
+        "start": 33
+      },
+      {
+        "start": 37
+      },
+      {
+        "start": 44
       }
     ]
   }
