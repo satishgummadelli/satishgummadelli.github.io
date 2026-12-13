@@ -36,3 +36,12 @@ In a live room, the lead's scroll position follows verse boundaries. A follower
 who changes script stays on the shared verse. To rehearse without a Firebase
 project, open `/ayyappabhajans/?rehearsal=1` and use the shared room link in a
 second tab of the same browser. Cross-device scroll following needs Firebase.
+
+## Change Now singing
+
+Open `/ayyappabhajans/admin/` on your phone while signed into GitHub as the
+repository owner. Copy a song ID, open the linked GitHub editor, paste it as
+the only line in `songs/now-singing.txt`, and commit to the publishing branch.
+GitHub repository permissions secure the edit. The public homepage checks the
+current selection every 20 seconds. A shared song link remains pinned to the
+song it names and offers the two script choices.

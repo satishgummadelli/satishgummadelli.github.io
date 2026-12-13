@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Set Now Singing | Ayyappa Bhajans</title>
+<link rel="stylesheet" href="../style.css?v=6">
+</head>
+<body>
+<main class="wrap">
+<h1>Set Now Singing</h1>
+<p>Copy the song you’re starting, then open the GitHub editor. Replace the existing line with the copied value and tap <strong>Commit changes</strong>.</p>
+<section class="sheet">
+<label for="song">Song</label>
+<select id="song">
+<option value="pambaa-ganapathi">Pambaa Ganapathi</option>
+<option value="chinna-chinna-murugaa">Chinna Chinna Murugaa</option>
+<option value="mallepoola-pallaki">Mallepoola Pallaki</option>
+</select>
+<button id="copy" type="button">Copy song ID</button>
+<input id="value" aria-label="Song ID" readonly hidden>
+<p id="status" role="status"></p>
+<a href="https://github.com/satishgummadelli/satishgummadelli.github.io/edit/master/ayyappabhajans/songs/now-singing.txt">Open GitHub editor</a>
+</section>
+<a href="../">View Now Singing</a>
+</main>
+<script type="module">
+const song = document.getElementById("song");
+const value = document.getElementById("value");
+const status = document.getElementById("status");
+document.getElementById("copy").addEventListener("click", async () => {
+  value.value = song.value;
+  try {
+    await navigator.clipboard.writeText(song.value);
+    status.textContent = "Copied. Paste it into the GitHub editor and commit.";
+  } catch {
+    value.hidden = false;
+    value.select();
+    status.textContent = "Copy this song ID, then open the GitHub editor.";
+  }
+});
+</script>
+</body>
+</html>

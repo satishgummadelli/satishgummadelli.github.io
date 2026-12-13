@@ -3,6 +3,8 @@ import { isLiveConfigured, newId, openRoom } from "./rooms.js";
 const el = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);
 const roomId = params.get("room");
+const pinnedSong = params.get("song");
+const nowPage = !pinnedSong && !roomId && params.get("rehearsal") !== "1";
 const wantsControl = params.get("lead") === "1";
 const rehearsal = !isLiveConfigured && params.get("rehearsal") === "1";
 const labels = {
@@ -44,14 +46,14 @@ function render() {
   const controller = mayControl();
   el("english").setAttribute("aria-pressed", String(language === "en"));
   el("telugu").setAttribute("aria-pressed", String(language === "te"));
-  el("song-picker").hidden = Boolean(roomId && !controller);
+  el("song-picker").hidden = !controller && (nowPage || Boolean(pinnedSong || roomId));
   el("song").disabled = writing;
   el("song").replaceChildren(...songs.map(item => new Option(item.title[language], item.id)));
   el("song").value = song.id;
-  el("start").hidden = (!isLiveConfigured && !rehearsal) || Boolean(roomId);
-  el("share").hidden = Boolean(roomId && !controller);
+  el("start").hidden = (!isLiveConfigured && !rehearsal) || Boolean(roomId || pinnedSong);
+  el("share").hidden = !controller && Boolean(pinnedSong || roomId);
   el("sheet").hidden = Boolean(roomId && !state && !params.get("song"));
-  el("song-announcement").hidden = !params.has("now");
+  el("song-announcement").hidden = !(nowPage || params.has("now"));
   el("song-announcement").textContent = language === "te" ? "ఇప్పుడు పాడుతున్న పాట" : "Now singing";
   el("title").textContent = song.title[language];
   document.title = song.title[language] + " | Ayyappa Bhajans";
@@ -133,6 +135,25 @@ window.addEventListener("scroll", () => {
   }, 160);
 }, {passive: true});
 
+async function refreshCurrentSong() {
+  const source = "https://raw.githubusercontent.com/satishgummadelli/satishgummadelli.github.io/master/ayyappabhajans/songs/now-singing.txt";
+  try {
+    const result = await fetch(source + "?revision=" + Math.floor(Date.now() / 20000), {cache: "no-store"});
+    if (!result.ok) throw Error("Current song unavailable");
+    const id = (await result.text()).trim();
+    const current = songs.find(item => item.id === id);
+    if (!current) throw Error("Unknown current song");
+    if (song !== current) {
+      song = current;
+      render();
+      window.scrollTo(0, 0);
+    }
+    report("");
+  } catch {
+    report("Couldn’t refresh the current song. Showing the last available lyrics.");
+  }
+}
+
 async function setup() {
   const result = await fetch("./songs/catalog.json?v=4", {cache: "no-cache"});
   if (!result.ok) throw Error("Catalog unavailable");
@@ -142,6 +163,11 @@ async function setup() {
   }));
   song = songs.find(item => item.id === params.get("song")) ?? songs[0];
   render();
+  if (nowPage) {
+    await refreshCurrentSong();
+    window.setInterval(refreshCurrentSong, 20000);
+    return;
+  }
   if (!roomId) { if (rehearsal) el("start").textContent = "Start rehearsal"; report(""); return; }
   if (!/^[a-f0-9]{32}$/.test(roomId)) {
     report("This room link is invalid.");
