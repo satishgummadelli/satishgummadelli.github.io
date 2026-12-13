@@ -1,0 +1,17 @@
+{
+  "rules": {
+    "ayyappaBhajans": {
+      "rooms": {
+        "$room": {
+          ".read": "auth != null && $room.matches(/^[a-f0-9]{32}$/)",
+          ".write": "auth != null && $room.matches(/^[a-f0-9]{32}$/) && newData.exists() && ((!data.exists() && newData.child('owner').val() === auth.uid) || (data.child('owner').val() === auth.uid && newData.child('owner').val() === auth.uid))",
+          ".validate": "newData.hasChildren(['owner', 'song', 'line'])",
+          "owner": { ".validate": "newData.isString()" },
+          "song": { ".validate": "newData.val() === 'pambaa-ganapathi' || newData.val() === 'chinna-chinna-murugaa' || newData.val() === 'mallepoola-pallaki'" },
+          "line": { ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() < 200 && newData.val() % 1 === 0" },
+          "$other": { ".validate": false }
+        }
+      }
+    }
+  }
+}
