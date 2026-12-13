@@ -51,6 +51,8 @@ function render() {
   el("start").hidden = (!isLiveConfigured && !rehearsal) || Boolean(roomId);
   el("share").hidden = Boolean(roomId && !controller);
   el("sheet").hidden = Boolean(roomId && !state && !params.get("song"));
+  el("song-announcement").hidden = !params.has("now");
+  el("song-announcement").textContent = language === "te" ? "ఇప్పుడు పాడుతున్న పాట" : "Now singing";
   el("title").textContent = song.title[language];
   document.title = song.title[language] + " | Ayyappa Bhajans";
   el("sheet").lang = language;
@@ -200,25 +202,27 @@ el("start").addEventListener("click", () => {
 });
 el("share").addEventListener("click", async () => {
   const url = new URL(location.href);
-  url.search = new URLSearchParams({song: song.id});
+  url.search = new URLSearchParams({song: song.id, now: "1"});
   if (mayControl()) {
     url.searchParams.set("room", roomId);
     if (rehearsal) url.searchParams.set("rehearsal", "1");
   }
+  const text = "Now singing: " + song.title.en + "\nఇప్పుడు పాడుతున్న పాట: " + song.title.te
+    + "\nOpen the lyrics and choose తెలుగు or English.";
   try {
     if (navigator.share) {
-      await navigator.share({ title: song.title[language], url: url.href });
+      await navigator.share({ text, url: url.href });
       return;
     }
-    await navigator.clipboard.writeText(url.href);
-    report("Song link copied.");
+    await navigator.clipboard.writeText(text + "\n" + url.href);
+    report("Song message copied. Paste it into your group chat.");
   } catch (error) {
     if (error.name === "AbortError") return;
     const input = el("share-link");
     input.hidden = false;
-    input.value = url.href;
+    input.value = text + "\n" + url.href;
     input.select();
-    report("Copy the song link below.");
+    report("Copy the song message below.");
   }
 });
 setup().catch(error => {

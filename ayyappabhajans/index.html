@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ayyappa Bhajans</title>
-<link rel="stylesheet" href="./style.css?v=3">
-<script type="module" src="./app.js?v=4"></script>
+<link rel="stylesheet" href="./style.css?v=5">
+<script type="module" src="./app.js?v=5"></script>
 </head>
 <body>
 <header><div class="wrap bar">
@@ -21,8 +21,9 @@
 <button id="share" type="button" hidden>Share song</button>
 </div>
 <p id="status" role="status">Loading songs…</p>
-<input id="share-link" aria-label="Link to copy" readonly hidden>
+<textarea id="share-link" aria-label="Song message to copy" rows="4" readonly hidden></textarea>
 <article class="sheet" id="sheet" hidden>
+<p id="song-announcement" hidden></p>
 <h1 id="title"></h1>
 <div class="legend" id="legend"></div>
 <div id="lyrics"></div>

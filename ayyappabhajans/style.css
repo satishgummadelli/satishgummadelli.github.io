@@ -38,3 +38,6 @@ h1 { margin: 0 0 9px; color: var(--rust); font: 700 clamp(1.65rem, 6vw, 2.65rem)
 [data-role="devotees"] .cue, [data-role="together"] .cue { color: var(--green); }
 
 .verse { scroll-margin-top: 100px; }
+
+#song-announcement { color: var(--green); font-weight: 700; margin: 0 0 3px; }
+#share-link { font: inherit; padding: 8px; }
