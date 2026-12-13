@@ -40,8 +40,8 @@ second tab of the same browser. Cross-device scroll following needs Firebase.
 ## Change Now singing
 
 Open `/ayyappabhajans/admin/` on your phone while signed into GitHub as the
-repository owner. Copy a song ID, open the linked GitHub editor, paste it as
-the only line in `songs/now-singing.txt`, and commit to the publishing branch.
-GitHub repository permissions secure the edit. The public homepage checks the
-current selection every 20 seconds. A shared song link remains pinned to the
-song it names and offers the two script choices.
+Gist owner. Copy a song ID, open the linked Gist editor, paste it as the only
+line in `now-singing.txt`, and save. The song ID is publicly readable via its
+link, and the owner's GitHub account controls edits. The homepage checks the
+setting every 20 seconds. Shared song links remain pinned to the named song
+and offer the two script choices.

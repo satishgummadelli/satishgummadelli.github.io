@@ -136,7 +136,7 @@ window.addEventListener("scroll", () => {
 }, {passive: true});
 
 async function refreshCurrentSong() {
-  const source = "https://raw.githubusercontent.com/satishgummadelli/satishgummadelli.github.io/master/ayyappabhajans/songs/now-singing.txt";
+  const source = "https://gist.githubusercontent.com/satishgummadelli/419636198736439ffeea762004055213/raw/now-singing.txt";
   try {
     const result = await fetch(source + "?revision=" + Math.floor(Date.now() / 20000), {cache: "no-store"});
     if (!result.ok) throw Error("Current song unavailable");
