@@ -44,3 +44,5 @@ line in `now-singing.txt`, and save. The song ID is publicly readable via its
 link, and the owner's GitHub account controls edits. The homepage checks the
 setting every 20 seconds. The permanent homepage link follows the current choice.
 Older song-specific links still open the song named in the URL.
+
+Use **Choose song** to read any song independently. **Now Singing** returns to the current selection.

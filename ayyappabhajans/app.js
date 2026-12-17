@@ -46,7 +46,7 @@ function render() {
   const controller = mayControl();
   el("english").setAttribute("aria-pressed", String(language === "en"));
   el("telugu").setAttribute("aria-pressed", String(language === "te"));
-  el("song-picker").hidden = !controller && (nowPage || Boolean(pinnedSong || roomId));
+  el("song-picker").hidden = false;
   el("song").disabled = writing;
   el("song").replaceChildren(...songs.map(item => new Option(item.title[language], item.id)));
   el("song").value = song.id;
@@ -57,6 +57,7 @@ function render() {
   el("song-announcement").textContent = language === "te" ? "ఇప్పుడు పాడుతున్న పాట" : "Now singing";
   el("now-singing").textContent = language === "te" ? "ఇప్పుడు పాడుతున్న పాట" : "Now Singing";
   el("now-singing").lang = language;
+  el("now-singing").href = "./?lang=" + language;
   el("title").textContent = song.title[language];
   document.title = song.title[language] + " | Ayyappa Bhajans";
   el("sheet").lang = language;
@@ -205,14 +206,18 @@ for (const [id, script] of [["english", "en"], ["telugu", "te"]]) {
 el("song").addEventListener("change", async () => {
   const target = songs.find(item => item.id === el("song").value);
   if (!target) return;
-  if (roomId) {
-    if (!mayControl() || writing) return;
+  if (mayControl()) {
+    if (writing) return;
     clearTimeout(scrollTimer);
     writing = true;
     render();
     try { await send(target.id, 0); }
     catch { report("Couldn’t update the live song. Try again."); }
     finally { writing = false; render(); }
+  } else if (nowPage || roomId || pinnedSong) {
+    const url = new URL("./", location.href);
+    url.search = new URLSearchParams({song: target.id, lang: language});
+    location.assign(url);
   } else {
     song = target;
     const url = new URL(location.href);
