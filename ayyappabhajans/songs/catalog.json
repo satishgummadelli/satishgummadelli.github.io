@@ -932,8 +932,8 @@
   {
     "id": "mallepoola-pallaki",
     "title": {
-      "en": "Mallepoola Pallaki",
-      "te": "మల్లెపూల పల్లకీ"
+      "en": "Mallepoola Pallakee Bangaaru Pallakee",
+      "te": "మల్లెపూల పల్లకీ బంగారు పల్లకీ"
     },
     "pdf": "Mallepoola-Pallaki-English-Telugu.pdf",
     "lines": [
@@ -1525,6 +1525,720 @@
       },
       {
         "start": 48
+      }
+    ]
+  },
+  {
+    "id": "shaasta-sannidhilo-abhishekam",
+    "title": {
+      "te": "శాస్తా సన్నిధిలో అభిషేకం",
+      "en": "Shaastaa Sannidhilo Abhishekam"
+    },
+    "verses": [
+      {
+        "start": 0
+      },
+      {
+        "start": 1
+      },
+      {
+        "start": 3
+      },
+      {
+        "start": 6
+      },
+      {
+        "start": 9
+      },
+      {
+        "start": 12
+      },
+      {
+        "start": 15
+      },
+      {
+        "start": 18
+      },
+      {
+        "start": 21
+      },
+      {
+        "start": 24
+      },
+      {
+        "start": 27
+      },
+      {
+        "start": 30
+      }
+    ],
+    "lines": [
+      {
+        "te": "అభిషేకప్రియనే శరణమయ్యప్ప",
+        "en": "Abhishekapriyane Sharanam Ayyappa",
+        "role": "lead"
+      },
+      {
+        "te": "శాస్తా సన్నిధిలో అభిషేకం ధర్మశాస్తా సన్నిధిలో అభిషేకం",
+        "en": "Shaastaa sannidhilo abhishekam, Dharmashaastaa sannidhilo abhishekam",
+        "role": "lead"
+      },
+      {
+        "te": "శాస్తా సన్నిధిలో అభిషేకం ధర్మశాస్తా సన్నిధిలో అభిషేకం",
+        "en": "Shaastaa sannidhilo abhishekam, Dharmashaastaa sannidhilo abhishekam",
+        "role": "devotees"
+      },
+      {
+        "te": "ఆవుపాలు తెచ్చినాము అయ్యప్పా",
+        "en": "Aavupaalu techchinaamu Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "నీకు పాలాభిషేకమయ్య అయ్యప్పా",
+        "en": "Neeku paalaabhishekamayya Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "॥ శాస్తా ॥",
+        "en": "|| Shaastaa ||",
+        "role": "devotees"
+      },
+      {
+        "te": "ఆవు నెయ్యి తెచ్చినాము అయ్యప్పా",
+        "en": "Aavu neyyi techchinaamu Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "నీకు నెయ్యాభిషేకమయ్య అయ్యప్పా",
+        "en": "Neeku neyyaabhishekamayya Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "॥ శాస్తా ॥",
+        "en": "|| Shaastaa ||",
+        "role": "devotees"
+      },
+      {
+        "te": "పుట్టతేనె తెచ్చినాము అయ్యప్పా",
+        "en": "Puttathene techchinaamu Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "నీకు తేనాభిషేకమయ్య అయ్యప్పా",
+        "en": "Neeku thenaabhishekamayya Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "॥ శాస్తా ॥",
+        "en": "|| Shaastaa ||",
+        "role": "devotees"
+      },
+      {
+        "te": "చందనము తెచ్చినాము అయ్యప్పా",
+        "en": "Chandanamu techchinaamu Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "నీకు చందనాభిషేకమయ్య అయ్యప్పా",
+        "en": "Neeku chandanaabhishekamayya Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "॥ శాస్తా ॥",
+        "en": "|| Shaastaa ||",
+        "role": "devotees"
+      },
+      {
+        "te": "విభూది తెచ్చినాము అయ్యప్పా",
+        "en": "Vibhoodi techchinaamu Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "నీకు భస్మాభిషేకమయ్య అయ్యప్పా",
+        "en": "Neeku bhasmaabhishekamayya Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "॥ శాస్తా ॥",
+        "en": "|| Shaastaa ||",
+        "role": "devotees"
+      },
+      {
+        "te": "లిల్లీపూలు తెచ్చినాము అయ్యప్పా",
+        "en": "Lillee poolu techchinaamu Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "నీకు పూలాభిషేకమయ్య అయ్యప్పా",
+        "en": "Neeku poolaabhishekamayya Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "॥ శాస్తా ॥",
+        "en": "|| Shaastaa ||",
+        "role": "devotees"
+      },
+      {
+        "te": "కర్పూరం తెచ్చినాము అయ్యప్పా",
+        "en": "Karpooram techchinaamu Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "నీకు కర్పూర హారతులు అయ్యప్పా",
+        "en": "Neeku karpoora haarathulu Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "॥ శాస్తా ॥",
+        "en": "|| Shaastaa ||",
+        "role": "devotees"
+      },
+      {
+        "te": "భక్తితోనే కొలిచేము అయ్యప్పా నీకు",
+        "en": "Bhakthithone kolichemu Ayyappaa neeku",
+        "role": "lead"
+      },
+      {
+        "te": "ఆత్మాభిషేకమయ్య అయ్యప్పా",
+        "en": "Aathmaabhishekamayya Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "॥ శాస్తా ॥",
+        "en": "|| Shaastaa ||",
+        "role": "devotees"
+      },
+      {
+        "te": "పన్నీరు తెచ్చినాము అయ్యప్పా నీకు",
+        "en": "Panneeru techchinaamu Ayyappaa neeku",
+        "role": "lead"
+      },
+      {
+        "te": "పన్నీరభిషేకమయ్య అయ్యప్పా",
+        "en": "Panneerabhishekamayya Ayyappaa",
+        "role": "lead"
+      },
+      {
+        "te": "॥ శాస్తా ॥",
+        "en": "|| Shaastaa ||",
+        "role": "devotees"
+      },
+      {
+        "te": "శ్రీ మణికంఠునికి అభిషేకం",
+        "en": "Shri Manikanthuniki abhishekam",
+        "role": "lead"
+      },
+      {
+        "te": "శ్రీ శబరి గిరిముడికి అభిషేకం",
+        "en": "Shri Shabari girimudiki abhishekam",
+        "role": "lead"
+      },
+      {
+        "te": "॥ శాస్తా ॥",
+        "en": "|| Shaastaa ||",
+        "role": "devotees"
+      }
+    ]
+  },
+  {
+    "id": "chinni-kaavadi-bangaaru-kaavadi",
+    "title": {
+      "te": "చిన్ని కావడి బంగారు కావడి",
+      "en": "Chinni Kaavadi Bangaaru Kaavadi"
+    },
+    "verses": [
+      {
+        "start": 0
+      },
+      {
+        "start": 4
+      },
+      {
+        "start": 8
+      },
+      {
+        "start": 12
+      }
+    ],
+    "lines": [
+      {
+        "te": "చిన్ని చిన్ని కావడి బంగారు కావడి",
+        "en": "Chinni chinni kaavadi bangaaru kaavadi",
+        "role": "lead"
+      },
+      {
+        "te": "పళనిమలై మురుగానుకు పాలా కావడి",
+        "en": "Palanimalai Murugaanuku paalaa kaavadi",
+        "role": "lead"
+      },
+      {
+        "te": "వేల్ మురుగా వేల్ మురుగా వేల్ మురుగా వేల్ × 2",
+        "en": "Vel Murugaa, Vel Murugaa, Vel Murugaa, Vel × 2",
+        "role": "lead"
+      },
+      {
+        "te": "॥ చిన్ని చిన్ని ॥",
+        "en": "|| Chinni chinni ||",
+        "role": "lead"
+      },
+      {
+        "te": "ఆరుద్య కావడి ఆరాధ్య కావడి",
+        "en": "Aarudya kaavadi aaraadhya kaavadi",
+        "role": "lead"
+      },
+      {
+        "te": "పళనిమలై మురుగనికి పాలా కావడి",
+        "en": "Palanimalai Muruganiki paalaa kaavadi",
+        "role": "lead"
+      },
+      {
+        "te": "వేల్ మురుగా వేల్ మురుగా వేల్ మురుగా వేల్ × 2",
+        "en": "Vel Murugaa, Vel Murugaa, Vel Murugaa, Vel × 2",
+        "role": "lead"
+      },
+      {
+        "te": "॥ చిన్ని చిన్ని ॥",
+        "en": "|| Chinni chinni ||",
+        "role": "lead"
+      },
+      {
+        "te": "రత్నాల కావడి ముత్యాల కావడి",
+        "en": "Rathnaala kaavadi muthyaala kaavadi",
+        "role": "lead"
+      },
+      {
+        "te": "పళనిమలై స్వామికి పాలా కావడి",
+        "en": "Palanimalai Swaamiki paalaa kaavadi",
+        "role": "lead"
+      },
+      {
+        "te": "వేల్ మురుగా వేల్ మురుగా వేల్ మురుగా వేల్ × 2",
+        "en": "Vel Murugaa, Vel Murugaa, Vel Murugaa, Vel × 2",
+        "role": "lead"
+      },
+      {
+        "te": "॥ చిన్ని చిన్ని ॥",
+        "en": "|| Chinni chinni ||",
+        "role": "lead"
+      },
+      {
+        "te": "కుంకుమపు కావడి చేదవాష్పా కావడి",
+        "en": "Kunkumapu kaavadi chedavaashpaa kaavadi",
+        "role": "lead"
+      },
+      {
+        "te": "పళనిమలై స్వామికి పాలా కావడి",
+        "en": "Palanimalai Swaamiki paalaa kaavadi",
+        "role": "lead"
+      },
+      {
+        "te": "వేల్ మురుగా వేల్ మురుగా వేల్ మురుగా వేల్ × 2",
+        "en": "Vel Murugaa, Vel Murugaa, Vel Murugaa, Vel × 2",
+        "role": "lead"
+      },
+      {
+        "te": "॥ చిన్ని చిన్ని ॥",
+        "en": "|| Chinni chinni ||",
+        "role": "lead"
+      }
+    ]
+  },
+  {
+    "id": "raavaa-ayyappa-swaami",
+    "title": {
+      "te": "రావా అయ్యప్ప స్వామి రవ్వల పందిళ్ళలోకి",
+      "en": "Raavaa Ayyappa Swaami Ravvala Pandillaloki"
+    },
+    "verses": [
+      {
+        "start": 0
+      },
+      {
+        "start": 2
+      },
+      {
+        "start": 4
+      },
+      {
+        "start": 6
+      },
+      {
+        "start": 10
+      },
+      {
+        "start": 16
+      },
+      {
+        "start": 22
+      }
+    ],
+    "lines": [
+      {
+        "te": "రావా అయ్యప్ప స్వామి రవ్వల పందిళ్ళలోకి",
+        "en": "Raavaa Ayyappa Swaami ravvala pandillaloki",
+        "role": "lead"
+      },
+      {
+        "te": "రావా అయ్యప్ప స్వామి రవ్వల పందిళ్ళలోకి",
+        "en": "Raavaa Ayyappa Swaami ravvala pandillaloki",
+        "role": "devotees"
+      },
+      {
+        "te": "రవ్వల పందిళ్ళలోన ముత్యాల ముగ్గులేసి",
+        "en": "Ravvala pandillalona muthyaala muggulesi",
+        "role": "lead"
+      },
+      {
+        "te": "రవ్వల పందిళ్ళలోన ముత్యాల ముగ్గులేసి",
+        "en": "Ravvala pandillalona muthyaala muggulesi",
+        "role": "devotees"
+      },
+      {
+        "te": "ముత్యాల ముగ్గులోన రతనాల రాసిపోసి",
+        "en": "Muthyaala muggulona rathanaala raasiposi",
+        "role": "lead"
+      },
+      {
+        "te": "ముత్యాల ముగ్గులోన రతనాల రాసిపోసి",
+        "en": "Muthyaala muggulona rathanaala raasiposi",
+        "role": "devotees"
+      },
+      {
+        "te": "రతనాల రాసిపైన పీటలే వేసినాము",
+        "en": "Rathanaala raasipaina peetale vesinaamu",
+        "role": "lead"
+      },
+      {
+        "te": "రావా… రావా… రావా… రావా… రావా… రావా…",
+        "en": "Raavaa… Raavaa… Raavaa… Raavaa… Raavaa… Raavaa…",
+        "role": "devotees"
+      },
+      {
+        "te": "రావా అయ్యప్ప స్వామి రవ్వల పందిళ్ళలోకి",
+        "en": "Raavaa Ayyappa Swaami ravvala pandillaloki",
+        "role": "devotees"
+      },
+      {
+        "te": "రావా అయ్యప్ప స్వామి రవ్వల పందిళ్ళలోకి",
+        "en": "Raavaa Ayyappa Swaami ravvala pandillaloki",
+        "role": "devotees"
+      },
+      {
+        "te": "అరటిచెట్లు తెచ్చినాము మండపాలు కట్టినాము",
+        "en": "Aratichetlu techchinaamu mandapaalu kattinaamu",
+        "role": "lead"
+      },
+      {
+        "te": "అరటిచెట్లు తెచ్చినాము మండపాలు కట్టినాము",
+        "en": "Aratichetlu techchinaamu mandapaalu kattinaamu",
+        "role": "devotees"
+      },
+      {
+        "te": "మల్లెపూలు తెచ్చినాము మాలలే కట్టినాము",
+        "en": "Mallepoolu techchinaamu maalale kattinaamu",
+        "role": "lead"
+      },
+      {
+        "te": "మల్లెపూలు తెచ్చినాము మాలలే కట్టినాము",
+        "en": "Mallepoolu techchinaamu maalale kattinaamu",
+        "role": "devotees"
+      },
+      {
+        "te": "కొబ్బరి ఆకులు తెచ్చినాము తోరణాలు కట్టినాము",
+        "en": "Kobbari aakulu techchinaamu thoranaalu kattinaamu",
+        "role": "lead"
+      },
+      {
+        "te": "॥ రావా… రావా ॥",
+        "en": "|| Raavaa… Raavaa ||",
+        "role": "devotees"
+      },
+      {
+        "te": "మేళతాళాల తోటి భజనలే చేసినాము",
+        "en": "Melathaalaala thoti bhajanale chesinaamu",
+        "role": "lead"
+      },
+      {
+        "te": "మేళతాళాల తోటి భజనలే చేసినాము",
+        "en": "Melathaalaala thoti bhajanale chesinaamu",
+        "role": "devotees"
+      },
+      {
+        "te": "ఆవునెయ్యి తోటి మేము దీపాలు పెట్టినాము",
+        "en": "Aavuneyyi thoti memu deepaalu pettinaamu",
+        "role": "lead"
+      },
+      {
+        "te": "ఆవునెయ్యి తోటి మేము దీపాలు పెట్టినాము",
+        "en": "Aavuneyyi thoti memu deepaalu pettinaamu",
+        "role": "devotees"
+      },
+      {
+        "te": "పంచామృతముల తోటి అభిషేకం చేసినాము",
+        "en": "Panchaamruthamula thoti abhishekam chesinaamu",
+        "role": "lead"
+      },
+      {
+        "te": "॥ రావా… రావా ॥",
+        "en": "|| Raavaa… Raavaa ||",
+        "role": "devotees"
+      },
+      {
+        "te": "మంత్రతంత్రాల తోటి పూజలే చేస్తాము",
+        "en": "Manthrathanthraala thoti poojale chestaamu",
+        "role": "lead"
+      },
+      {
+        "te": "మంత్రతంత్రాల తోటి పూజలే చేస్తాము",
+        "en": "Manthrathanthraala thoti poojale chestaamu",
+        "role": "devotees"
+      },
+      {
+        "te": "పాలు పండ్లు తెచ్చినాము నైవేద్యం పెట్టినాము",
+        "en": "Paalu pandlu techchinaamu naivedyam pettinaamu",
+        "role": "lead"
+      },
+      {
+        "te": "పాలు పండ్లు తెచ్చినాము నైవేద్యం పెట్టినాము",
+        "en": "Paalu pandlu techchinaamu naivedyam pettinaamu",
+        "role": "devotees"
+      },
+      {
+        "te": "కర్పూరం వెలిగించి హారతులే ఇస్తాము",
+        "en": "Karpooram veliginchi haarathule isthaamu",
+        "role": "lead"
+      },
+      {
+        "te": "॥ రావా… రావా ॥",
+        "en": "|| Raavaa… Raavaa ||",
+        "role": "devotees"
+      }
+    ]
+  },
+  {
+    "id": "aadishesha-ananthashayanam",
+    "title": {
+      "te": "ఆదిశేష అనంతశయనం శ్రీనివాస శ్రీవెంకటేశ",
+      "en": "Aadishesha Ananthashayanam Srinivaasa Sri Venkatesha"
+    },
+    "verses": [
+      {
+        "start": 0
+      },
+      {
+        "start": 1
+      },
+      {
+        "start": 4
+      },
+      {
+        "start": 7
+      },
+      {
+        "start": 10
+      },
+      {
+        "start": 13
+      },
+      {
+        "start": 16
+      },
+      {
+        "start": 19
+      },
+      {
+        "start": 22
+      },
+      {
+        "start": 25
+      },
+      {
+        "start": 28
+      },
+      {
+        "start": 31
+      }
+    ],
+    "lines": [
+      {
+        "te": "ఆదిశేష అనంతశయనం శ్రీనివాస శ్రీవెంకటేశ",
+        "en": "Aadishesha Ananthashayanam Srinivaasa Sri Venkatesha",
+        "role": "lead"
+      },
+      {
+        "te": "రఘుకుల తిలక - రఘురామ చంద్ర",
+        "en": "Raghukula thilaka - Raghuraama Chandra",
+        "role": "lead"
+      },
+      {
+        "te": "సీతాపతే - శ్రీరామ చంద్రుడు",
+        "en": "Seethaapathe - Sri Raama Chandrudu",
+        "role": "lead"
+      },
+      {
+        "te": "॥ ఆదిశేష ॥",
+        "en": "|| Aadishesha ||",
+        "role": "lead"
+      },
+      {
+        "te": "యదుకుల భూషణ - యశోద నందన",
+        "en": "Yadukula bhooshana - Yashoda nandana",
+        "role": "lead"
+      },
+      {
+        "te": "రాధాపతే - గోపాల కృష్ణ",
+        "en": "Raadhaapathe - Gopaala Krishna",
+        "role": "lead"
+      },
+      {
+        "te": "॥ ఆదిశేష ॥",
+        "en": "|| Aadishesha ||",
+        "role": "lead"
+      },
+      {
+        "te": "పన్నగ భూషణ - కైలాస వాస",
+        "en": "Pannaga bhooshana - Kailaasa vaasa",
+        "role": "lead"
+      },
+      {
+        "te": "గౌరీపతే - శివశంభో శంకర",
+        "en": "Gaureepathe - Shiva Shambho Shankara",
+        "role": "lead"
+      },
+      {
+        "te": "॥ ఆదిశేష ॥",
+        "en": "|| Aadishesha ||",
+        "role": "lead"
+      },
+      {
+        "te": "వనపులి వాహనం - విల్లాడి వీర",
+        "en": "Vanapuli vaahanam - Villaadi veera",
+        "role": "lead"
+      },
+      {
+        "te": "శబరి గిరీశ్వరుడు - శ్రీ ధర్మ శాస్తా",
+        "en": "Shabari Gireeshwarudu - Sri Dharma Shaastaa",
+        "role": "lead"
+      },
+      {
+        "te": "॥ ఆదిశేష ॥",
+        "en": "|| Aadishesha ||",
+        "role": "lead"
+      },
+      {
+        "te": "రాక్షస మర్దన - శ్రీరామ దూత",
+        "en": "Raakshasa mardana - Sri Raama dootha",
+        "role": "lead"
+      },
+      {
+        "te": "అంజనీ పుత్ర - జై హనుమంత",
+        "en": "Anjanee puthra - Jai Hanumantha",
+        "role": "lead"
+      },
+      {
+        "te": "॥ ఆదిశేష ॥",
+        "en": "|| Aadishesha ||",
+        "role": "lead"
+      },
+      {
+        "te": "వానర వీర - వాయు కుమార",
+        "en": "Vaanara veera - Vaayu Kumaara",
+        "role": "lead"
+      },
+      {
+        "te": "అతి బలవంత - జై వీర హనుమాన్",
+        "en": "Athi balavantha - Jai Veera Hanumaan",
+        "role": "lead"
+      },
+      {
+        "te": "॥ ఆదిశేష ॥",
+        "en": "|| Aadishesha ||",
+        "role": "lead"
+      },
+      {
+        "te": "హరిహర సుతనే - శ్రీ మణికంఠ",
+        "en": "Harihara suthane - Sri Manikantha",
+        "role": "lead"
+      },
+      {
+        "te": "శరణం శరణం - అయ్యప్ప స్వామి",
+        "en": "Sharanam sharanam - Ayyappa Swaami",
+        "role": "lead"
+      },
+      {
+        "te": "॥ ఆదిశేష ॥",
+        "en": "|| Aadishesha ||",
+        "role": "lead"
+      },
+      {
+        "te": "కాషాయాంబర - శ్రీ లక్ష్మీ వాస",
+        "en": "Kaashaayaambara - Sri Lakshmee vaasa",
+        "role": "lead"
+      },
+      {
+        "te": "షిరిడీ పతే - శ్రీ సాయి నాథ",
+        "en": "Shiridee pathe - Sri Saayi Naatha",
+        "role": "lead"
+      },
+      {
+        "te": "॥ ఆదిశేష ॥",
+        "en": "|| Aadishesha ||",
+        "role": "lead"
+      },
+      {
+        "te": "ఆనంద నిలయ - విల్లాడి వీర",
+        "en": "Aananda nilaya - Villaadi veera",
+        "role": "lead"
+      },
+      {
+        "te": "మోహినీ పుత్ర - స్వామియే శరణం",
+        "en": "Mohinee puthra - Swaamiye sharanam",
+        "role": "lead"
+      },
+      {
+        "te": "॥ ఆదిశేష ॥",
+        "en": "|| Aadishesha ||",
+        "role": "lead"
+      },
+      {
+        "te": "కలియుగ జ్యోతి - శబరి గిరీశం",
+        "en": "Kaliyuga jyothi - Shabari Gireesham",
+        "role": "lead"
+      },
+      {
+        "te": "అనాధ రక్షక - అయ్యప్ప శరణం",
+        "en": "Anaadha rakshaka - Ayyappa sharanam",
+        "role": "lead"
+      },
+      {
+        "te": "॥ ఆదిశేష ॥",
+        "en": "|| Aadishesha ||",
+        "role": "lead"
+      },
+      {
+        "te": "వెంకటేశ వెంకటేశ - వెంకటేశ పాహిమామ్",
+        "en": "Venkatesha Venkatesha - Venkatesha paahimaam",
+        "role": "lead"
+      },
+      {
+        "te": "శ్రీనివాస శ్రీనివాస - శ్రీనివాస రక్షమాం",
+        "en": "Srinivaasa Srinivaasa - Srinivaasa rakshamaam",
+        "role": "lead"
+      },
+      {
+        "te": "వెంకటేశ పాహిమాం - శ్రీనివాస రక్షమాం",
+        "en": "Venkatesha paahimaam - Srinivaasa rakshamaam",
+        "role": "lead"
+      },
+      {
+        "te": "శ్రీనివాస రక్షమాం - వెంకటేశ పాహిమాం",
+        "en": "Srinivaasa rakshamaam - Venkatesha paahimaam",
+        "role": "lead"
+      },
+      {
+        "te": "॥ ఆదిశేష ॥",
+        "en": "|| Aadishesha ||",
+        "role": "lead"
       }
     ]
   }
