@@ -78,7 +78,8 @@ function render() {
       const item = document.createElement("p");
       item.className = "lyric";
       item.dataset.role = row.role;
-      item.append(cue(row.role), document.createTextNode(row[language]));
+      const marker = row.showCue === false ? document.createElement("span") : cue(row.role);
+      item.append(marker, document.createTextNode(row[language]));
       block.append(item);
     }
     return block;
@@ -155,13 +156,14 @@ async function refreshCurrentSong() {
 }
 
 async function setup() {
-  const result = await fetch("./songs/catalog.json?v=7", {cache: "no-cache"});
+  const result = await fetch("./songs/catalog.json?v=8", {cache: "no-cache"});
   if (!result.ok) throw Error("Catalog unavailable");
   songs = (await result.json()).map(item => ({
     ...item,
     verses: Array.isArray(item.verses) && item.verses.length ? item.verses : [{start: 0}]
   }));
-  song = songs.find(item => item.id === params.get("song")) ?? songs[0];
+  song = songs.find(item => item.id === (params.get("song") || "ganesha-sharanam"))
+    ?? songs.find(item => item.id === "ganesha-sharanam") ?? songs[0];
   render();
   if (nowPage) {
     await refreshCurrentSong();

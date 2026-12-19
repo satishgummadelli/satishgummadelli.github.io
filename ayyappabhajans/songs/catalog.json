@@ -2026,37 +2026,37 @@
         "start": 0
       },
       {
-        "start": 1
-      },
-      {
-        "start": 4
+        "start": 2
       },
       {
         "start": 7
       },
       {
-        "start": 10
+        "start": 12
       },
       {
-        "start": 13
-      },
-      {
-        "start": 16
-      },
-      {
-        "start": 19
+        "start": 17
       },
       {
         "start": 22
       },
       {
-        "start": 25
+        "start": 27
       },
       {
-        "start": 28
+        "start": 32
       },
       {
-        "start": 31
+        "start": 37
+      },
+      {
+        "start": 42
+      },
+      {
+        "start": 47
+      },
+      {
+        "start": 52
       }
     ],
     "lines": [
@@ -2066,9 +2066,19 @@
         "role": "lead"
       },
       {
+        "te": "ఆదిశేష అనంతశయనం శ్రీనివాస శ్రీవెంకటేశ",
+        "en": "Aadishesha Ananthashayanam Srinivaasa Sri Venkatesha",
+        "role": "devotees"
+      },
+      {
         "te": "రఘుకుల తిలక - రఘురామ చంద్ర",
         "en": "Raghukula thilaka - Raghuraama Chandra",
         "role": "lead"
+      },
+      {
+        "te": "రఘుకుల తిలక - రఘురామ చంద్ర",
+        "en": "Raghukula thilaka - Raghuraama Chandra",
+        "role": "devotees"
       },
       {
         "te": "సీతాపతే - శ్రీరామ చంద్రుడు",
@@ -2076,9 +2086,15 @@
         "role": "lead"
       },
       {
+        "te": "సీతాపతే - శ్రీరామ చంద్రుడు",
+        "en": "Seethaapathe - Sri Raama Chandrudu",
+        "role": "devotees"
+      },
+      {
         "te": "॥ ఆదిశేష ॥",
         "en": "|| Aadishesha ||",
-        "role": "lead"
+        "role": "lead",
+        "showCue": false
       },
       {
         "te": "యదుకుల భూషణ - యశోద నందన",
@@ -2086,14 +2102,25 @@
         "role": "lead"
       },
       {
+        "te": "యదుకుల భూషణ - యశోద నందన",
+        "en": "Yadukula bhooshana - Yashoda nandana",
+        "role": "devotees"
+      },
+      {
         "te": "రాధాపతే - గోపాల కృష్ణ",
         "en": "Raadhaapathe - Gopaala Krishna",
         "role": "lead"
       },
       {
+        "te": "రాధాపతే - గోపాల కృష్ణ",
+        "en": "Raadhaapathe - Gopaala Krishna",
+        "role": "devotees"
+      },
+      {
         "te": "॥ ఆదిశేష ॥",
         "en": "|| Aadishesha ||",
-        "role": "lead"
+        "role": "lead",
+        "showCue": false
       },
       {
         "te": "పన్నగ భూషణ - కైలాస వాస",
@@ -2101,14 +2128,25 @@
         "role": "lead"
       },
       {
+        "te": "పన్నగ భూషణ - కైలాస వాస",
+        "en": "Pannaga bhooshana - Kailaasa vaasa",
+        "role": "devotees"
+      },
+      {
         "te": "గౌరీపతే - శివశంభో శంకర",
         "en": "Gaureepathe - Shiva Shambho Shankara",
         "role": "lead"
       },
       {
+        "te": "గౌరీపతే - శివశంభో శంకర",
+        "en": "Gaureepathe - Shiva Shambho Shankara",
+        "role": "devotees"
+      },
+      {
         "te": "॥ ఆదిశేష ॥",
         "en": "|| Aadishesha ||",
-        "role": "lead"
+        "role": "lead",
+        "showCue": false
       },
       {
         "te": "వనపులి వాహనం - విల్లాడి వీర",
@@ -2116,14 +2154,25 @@
         "role": "lead"
       },
       {
+        "te": "వనపులి వాహనం - విల్లాడి వీర",
+        "en": "Vanapuli vaahanam - Villaadi veera",
+        "role": "devotees"
+      },
+      {
         "te": "శబరి గిరీశ్వరుడు - శ్రీ ధర్మ శాస్తా",
         "en": "Shabari Gireeshwarudu - Sri Dharma Shaastaa",
         "role": "lead"
       },
       {
+        "te": "శబరి గిరీశ్వరుడు - శ్రీ ధర్మ శాస్తా",
+        "en": "Shabari Gireeshwarudu - Sri Dharma Shaastaa",
+        "role": "devotees"
+      },
+      {
         "te": "॥ ఆదిశేష ॥",
         "en": "|| Aadishesha ||",
-        "role": "lead"
+        "role": "lead",
+        "showCue": false
       },
       {
         "te": "రాక్షస మర్దన - శ్రీరామ దూత",
@@ -2131,14 +2180,25 @@
         "role": "lead"
       },
       {
+        "te": "రాక్షస మర్దన - శ్రీరామ దూత",
+        "en": "Raakshasa mardana - Sri Raama dootha",
+        "role": "devotees"
+      },
+      {
         "te": "అంజనీ పుత్ర - జై హనుమంత",
         "en": "Anjanee puthra - Jai Hanumantha",
         "role": "lead"
       },
       {
+        "te": "అంజనీ పుత్ర - జై హనుమంత",
+        "en": "Anjanee puthra - Jai Hanumantha",
+        "role": "devotees"
+      },
+      {
         "te": "॥ ఆదిశేష ॥",
         "en": "|| Aadishesha ||",
-        "role": "lead"
+        "role": "lead",
+        "showCue": false
       },
       {
         "te": "వానర వీర - వాయు కుమార",
@@ -2146,14 +2206,25 @@
         "role": "lead"
       },
       {
+        "te": "వానర వీర - వాయు కుమార",
+        "en": "Vaanara veera - Vaayu Kumaara",
+        "role": "devotees"
+      },
+      {
         "te": "అతి బలవంత - జై వీర హనుమాన్",
         "en": "Athi balavantha - Jai Veera Hanumaan",
         "role": "lead"
       },
       {
+        "te": "అతి బలవంత - జై వీర హనుమాన్",
+        "en": "Athi balavantha - Jai Veera Hanumaan",
+        "role": "devotees"
+      },
+      {
         "te": "॥ ఆదిశేష ॥",
         "en": "|| Aadishesha ||",
-        "role": "lead"
+        "role": "lead",
+        "showCue": false
       },
       {
         "te": "హరిహర సుతనే - శ్రీ మణికంఠ",
@@ -2161,14 +2232,25 @@
         "role": "lead"
       },
       {
+        "te": "హరిహర సుతనే - శ్రీ మణికంఠ",
+        "en": "Harihara suthane - Sri Manikantha",
+        "role": "devotees"
+      },
+      {
         "te": "శరణం శరణం - అయ్యప్ప స్వామి",
         "en": "Sharanam sharanam - Ayyappa Swaami",
         "role": "lead"
       },
       {
+        "te": "శరణం శరణం - అయ్యప్ప స్వామి",
+        "en": "Sharanam sharanam - Ayyappa Swaami",
+        "role": "devotees"
+      },
+      {
         "te": "॥ ఆదిశేష ॥",
         "en": "|| Aadishesha ||",
-        "role": "lead"
+        "role": "lead",
+        "showCue": false
       },
       {
         "te": "కాషాయాంబర - శ్రీ లక్ష్మీ వాస",
@@ -2176,14 +2258,25 @@
         "role": "lead"
       },
       {
+        "te": "కాషాయాంబర - శ్రీ లక్ష్మీ వాస",
+        "en": "Kaashaayaambara - Sri Lakshmee vaasa",
+        "role": "devotees"
+      },
+      {
         "te": "షిరిడీ పతే - శ్రీ సాయి నాథ",
         "en": "Shiridee pathe - Sri Saayi Naatha",
         "role": "lead"
       },
       {
+        "te": "షిరిడీ పతే - శ్రీ సాయి నాథ",
+        "en": "Shiridee pathe - Sri Saayi Naatha",
+        "role": "devotees"
+      },
+      {
         "te": "॥ ఆదిశేష ॥",
         "en": "|| Aadishesha ||",
-        "role": "lead"
+        "role": "lead",
+        "showCue": false
       },
       {
         "te": "ఆనంద నిలయ - విల్లాడి వీర",
@@ -2191,14 +2284,25 @@
         "role": "lead"
       },
       {
+        "te": "ఆనంద నిలయ - విల్లాడి వీర",
+        "en": "Aananda nilaya - Villaadi veera",
+        "role": "devotees"
+      },
+      {
         "te": "మోహినీ పుత్ర - స్వామియే శరణం",
         "en": "Mohinee puthra - Swaamiye sharanam",
         "role": "lead"
       },
       {
+        "te": "మోహినీ పుత్ర - స్వామియే శరణం",
+        "en": "Mohinee puthra - Swaamiye sharanam",
+        "role": "devotees"
+      },
+      {
         "te": "॥ ఆదిశేష ॥",
         "en": "|| Aadishesha ||",
-        "role": "lead"
+        "role": "lead",
+        "showCue": false
       },
       {
         "te": "కలియుగ జ్యోతి - శబరి గిరీశం",
@@ -2206,14 +2310,25 @@
         "role": "lead"
       },
       {
+        "te": "కలియుగ జ్యోతి - శబరి గిరీశం",
+        "en": "Kaliyuga jyothi - Shabari Gireesham",
+        "role": "devotees"
+      },
+      {
         "te": "అనాధ రక్షక - అయ్యప్ప శరణం",
         "en": "Anaadha rakshaka - Ayyappa sharanam",
         "role": "lead"
       },
       {
+        "te": "అనాధ రక్షక - అయ్యప్ప శరణం",
+        "en": "Anaadha rakshaka - Ayyappa sharanam",
+        "role": "devotees"
+      },
+      {
         "te": "॥ ఆదిశేష ॥",
         "en": "|| Aadishesha ||",
-        "role": "lead"
+        "role": "lead",
+        "showCue": false
       },
       {
         "te": "వెంకటేశ వెంకటేశ - వెంకటేశ పాహిమామ్",
@@ -2221,9 +2336,19 @@
         "role": "lead"
       },
       {
+        "te": "వెంకటేశ వెంకటేశ - వెంకటేశ పాహిమామ్",
+        "en": "Venkatesha Venkatesha - Venkatesha paahimaam",
+        "role": "devotees"
+      },
+      {
         "te": "శ్రీనివాస శ్రీనివాస - శ్రీనివాస రక్షమాం",
         "en": "Srinivaasa Srinivaasa - Srinivaasa rakshamaam",
         "role": "lead"
+      },
+      {
+        "te": "శ్రీనివాస శ్రీనివాస - శ్రీనివాస రక్షమాం",
+        "en": "Srinivaasa Srinivaasa - Srinivaasa rakshamaam",
+        "role": "devotees"
       },
       {
         "te": "వెంకటేశ పాహిమాం - శ్రీనివాస రక్షమాం",
@@ -2231,14 +2356,25 @@
         "role": "lead"
       },
       {
+        "te": "వెంకటేశ పాహిమాం - శ్రీనివాస రక్షమాం",
+        "en": "Venkatesha paahimaam - Srinivaasa rakshamaam",
+        "role": "devotees"
+      },
+      {
         "te": "శ్రీనివాస రక్షమాం - వెంకటేశ పాహిమాం",
         "en": "Srinivaasa rakshamaam - Venkatesha paahimaam",
         "role": "lead"
       },
       {
+        "te": "శ్రీనివాస రక్షమాం - వెంకటేశ పాహిమాం",
+        "en": "Srinivaasa rakshamaam - Venkatesha paahimaam",
+        "role": "devotees"
+      },
+      {
         "te": "॥ ఆదిశేష ॥",
         "en": "|| Aadishesha ||",
-        "role": "lead"
+        "role": "lead",
+        "showCue": false
       }
     ]
   },
