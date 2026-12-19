@@ -155,7 +155,7 @@ async function refreshCurrentSong() {
 }
 
 async function setup() {
-  const result = await fetch("./songs/catalog.json?v=6", {cache: "no-cache"});
+  const result = await fetch("./songs/catalog.json?v=7", {cache: "no-cache"});
   if (!result.ok) throw Error("Catalog unavailable");
   songs = (await result.json()).map(item => ({
     ...item,

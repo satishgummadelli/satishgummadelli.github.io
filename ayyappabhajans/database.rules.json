@@ -10,7 +10,7 @@
             ".validate": "newData.isString()"
           },
           "song": {
-            ".validate": "newData.val() === 'pambaa-ganapathi' || newData.val() === 'chinna-chinna-murugaa' || newData.val() === 'mallepoola-pallaki' || newData.val() === 'umamaheshwara-udipi' || newData.val() === 'shaasta-sannidhilo-abhishekam' || newData.val() === 'chinni-kaavadi-bangaaru-kaavadi' || newData.val() === 'raavaa-ayyappa-swaami' || newData.val() === 'aadishesha-ananthashayanam'"
+            ".validate": "newData.val() === 'pambaa-ganapathi' || newData.val() === 'chinna-chinna-murugaa' || newData.val() === 'mallepoola-pallaki' || newData.val() === 'umamaheshwara-udipi' || newData.val() === 'shaasta-sannidhilo-abhishekam' || newData.val() === 'chinni-kaavadi-bangaaru-kaavadi' || newData.val() === 'raavaa-ayyappa-swaami' || newData.val() === 'aadishesha-ananthashayanam' || newData.val() === 'sri-ayyappa-swaami-ninaadaalu' || newData.val() === 'harivaraasanam' || newData.val() === 'amba-parameshwari' || newData.val() === 'ganesha-sharanam' || newData.val() === 'sri-ayyappa-mettu-paata'"
           },
           "line": {
             ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() < 200 && newData.val() % 1 === 0"
