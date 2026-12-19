@@ -55,9 +55,6 @@ function render() {
   el("sheet").hidden = Boolean(roomId && !state && !params.get("song"));
   el("song-announcement").hidden = !(nowPage || params.has("now"));
   el("song-announcement").textContent = language === "te" ? "ఇప్పుడు పాడుతున్న పాట" : "Now singing";
-  el("now-singing").textContent = language === "te" ? "ఇప్పుడు పాడుతున్న పాట" : "Now Singing";
-  el("now-singing").lang = language;
-  el("now-singing").href = "./?lang=" + language;
   el("title").textContent = song.title[language];
   document.title = song.title[language] + " | Ayyappa Bhajans";
   el("sheet").lang = language;
@@ -138,10 +135,10 @@ window.addEventListener("scroll", () => {
   }, 160);
 }, {passive: true});
 
-async function refreshCurrentSong(force = false) {
+async function refreshCurrentSong() {
   const source = "https://gist.githubusercontent.com/satishgummadelli/419636198736439ffeea762004055213/raw/now-singing.txt";
   try {
-    const result = await fetch(source + "?revision=" + (force ? Date.now() : Math.floor(Date.now() / 20000)), {cache: "no-store"});
+    const result = await fetch(source + "?revision=" + Math.floor(Date.now() / 20000), {cache: "no-store"});
     if (!result.ok) throw Error("Current song unavailable");
     const id = (await result.text()).trim();
     const current = songs.find(item => item.id === id);
@@ -232,13 +229,6 @@ el("start").addEventListener("click", () => {
   const room = new URLSearchParams({room: newId(), lead: "1", song: song.id, lang: language});
   if (rehearsal) room.set("rehearsal", "1");
   location.search = room;
-});
-el("now-singing").addEventListener("click", async event => {
-  if (!nowPage || !song || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-  event.preventDefault();
-  report(language === "te" ? "పాటను చూస్తున్నాం…" : "Checking the current song…");
-  await refreshCurrentSong(true);
-  el("sheet").scrollIntoView({block: "start"});
 });
 el("share").addEventListener("click", async () => {
   const url = new URL(location.href);
