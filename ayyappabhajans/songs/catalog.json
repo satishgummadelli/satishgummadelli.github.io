@@ -1207,5 +1207,325 @@
         "start": 44
       }
     ]
+  },
+  {
+    "id": "umamaheshwara-udipi",
+    "title": {
+      "en": "UmaMaheshwara Udipi",
+      "te": "ఉమామహేశ్వర ఉడిపి"
+    },
+    "pdf": "UmaMaheshwara-Udipi-English-Telugu.pdf",
+    "lines": [
+      {
+        "te": "ఓం శ్రీ స్వామినే శరణమయ్యప్ప",
+        "en": "Om Shri Swaamine Sharanam Ayyappa",
+        "role": "lead"
+      },
+      {
+        "te": "షణ్ముఖ సోదరనే శరణమయ్యప్ప",
+        "en": "Shanmukha Sodarane Sharanam Ayyappa",
+        "role": "lead"
+      },
+      {
+        "te": "ఓం శ్రీ స్వామినే శరణమయ్యప్ప",
+        "en": "Om Shri Swaamine Sharanam Ayyappa",
+        "role": "lead"
+      },
+      {
+        "te": "ఉమామహేశ్వర కుమార గురవే పళని సుబ్రహ్మణ్యం",
+        "en": "Umaamaheshwara Kumaara Gurave Palani Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "హరభక్త జనప్రియ పంకజలోచన బాలసుబ్రహ్మణ్యం",
+        "en": "Harabhakta Janapriya Pankajalochana Baala Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "ఉమామహేశ్వర కుమార గురవే పళని సుబ్రహ్మణ్యం",
+        "en": "Umaamaheshwara Kumaara Gurave Palani Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "హరభక్త జనప్రియ పంకజలోచన బాలసుబ్రహ్మణ్యం",
+        "en": "Harabhakta Janapriya Pankajalochana Baala Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "సుబ్రహ్మణ్యం సుబ్రహ్మణ్యం షణ్ముఖనాథ సుబ్రహ్మణ్యం",
+        "en": "Subrahmanyam Subrahmanyam Shanmukhanaatha Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "సుబ్రహ్మణ్యం సుబ్రహ్మణ్యం షణ్ముఖనాథ సుబ్రహ్మణ్యం",
+        "en": "Subrahmanyam Subrahmanyam Shanmukhanaatha Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "షణ్ముఖనాథ సుబ్రహ్మణ్యం స్వామినాథ సుబ్రహ్మణ్యం",
+        "en": "Shanmukhanaatha Subrahmanyam Swaaminaatha Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "షణ్ముఖనాథ సుబ్రహ్మణ్యం స్వామినాథ సుబ్రహ్మణ్యం",
+        "en": "Shanmukhanaatha Subrahmanyam Swaaminaatha Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "ఉమామహేశ్వర కుమార గురవే పళని సుబ్రహ్మణ్యం",
+        "en": "Umaamaheshwara Kumaara Gurave Palani Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "హరభక్త జనప్రియ పంకజలోచన బాలసుబ్రహ్మణ్యం",
+        "en": "Harabhakta Janapriya Pankajalochana Baala Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "॥ ఉమామహేశ్వర ॥",
+        "en": "॥ Umaamaheshwara ॥",
+        "role": "devotees"
+      },
+      {
+        "te": "మయూరవాహన సుబ్రహ్మణ్యం మహిమస్వరూప సుబ్రహ్మణ్యం",
+        "en": "Mayoora Vaahana Subrahmanyam, Mahima Swaroopa Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "మయూరవాహన సుబ్రహ్మణ్యం మహిమస్వరూప సుబ్రహ్మణ్యం",
+        "en": "Mayoora Vaahana Subrahmanyam, Mahima Swaroopa Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "వేలాయుధనే సుబ్రహ్మణ్యం శూలాయుధనే సుబ్రహ్మణ్యం",
+        "en": "Velaayudhane Subrahmanyam, Shoolaayudhane Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "వేలాయుధనే సుబ్రహ్మణ్యం శూలాయుధనే సుబ్రహ్మణ్యం",
+        "en": "Velaayudhane Subrahmanyam, Shoolaayudhane Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "శివ శివ శివ శివ సుబ్రహ్మణ్యం హర హర హర హర సుబ్రహ్మణ్యం",
+        "en": "Shiva Shiva Shiva Shiva Subrahmanyam, Hara Hara Hara Hara Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "శివ శివ శివ శివ సుబ్రహ్మణ్యం హర హర హర హర సుబ్రహ్మణ్యం",
+        "en": "Shiva Shiva Shiva Shiva Subrahmanyam, Hara Hara Hara Hara Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "హర హర హర సుబ్రహ్మణ్యం శివ శివ శివ శివ సుబ్రహ్మణ్యం",
+        "en": "Hara Hara Hara Subrahmanyam, Shiva Shiva Shiva Shiva Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "హర హర హర సుబ్రహ్మణ్యం శివ శివ శివ శివ సుబ్రహ్మణ్యం",
+        "en": "Hara Hara Hara Subrahmanyam, Shiva Shiva Shiva Shiva Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "ఉమామహేశ్వర కుమార గురవే పళని సుబ్రహ్మణ్యం",
+        "en": "Umaamaheshwara Kumaara Gurave Palani Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "హరభక్త జనప్రియ పంకజలోచన బాలసుబ్రహ్మణ్యం",
+        "en": "Harabhakta Janapriya Pankajalochana Baala Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "॥ ఉమామహేశ్వర ॥",
+        "en": "॥ Umaamaheshwara ॥",
+        "role": "devotees"
+      },
+      {
+        "te": "గణపతి సోదర సుబ్రహ్మణ్యం అయ్యప్ప సోదర సుబ్రహ్మణ్యం",
+        "en": "Ganapati Sodara Subrahmanyam, Ayyappa Sodara Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "గణపతి సోదర సుబ్రహ్మణ్యం అయ్యప్ప సోదర సుబ్రహ్మణ్యం",
+        "en": "Ganapati Sodara Subrahmanyam, Ayyappa Sodara Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "గురుశరవణభవ సుబ్రహ్మణ్యం శివశరవణభవ సుబ్రహ్మణ్యం",
+        "en": "Guru Sharavanabhava Subrahmanyam, Shiva Sharavanabhava Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "గురుశరవణభవ సుబ్రహ్మణ్యం శివశరవణభవ సుబ్రహ్మణ్యం",
+        "en": "Guru Sharavanabhava Subrahmanyam, Shiva Sharavanabhava Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "ఉమామహేశ్వర కుమార గురవే పళని సుబ్రహ్మణ్యం",
+        "en": "Umaamaheshwara Kumaara Gurave Palani Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "హరభక్త జనప్రియ పంకజలోచన బాలసుబ్రహ్మణ్యం",
+        "en": "Harabhakta Janapriya Pankajalochana Baala Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "॥ ఉమామహేశ్వర ॥",
+        "en": "॥ Umaamaheshwara ॥",
+        "role": "devotees"
+      },
+      {
+        "te": "సుబ్రహ్మణ్యం సుబ్రహ్మణ్యం షణ్ముఖనాథ సుబ్రహ్మణ్యం",
+        "en": "Subrahmanyam Subrahmanyam Shanmukhanaatha Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "సుబ్రహ్మణ్యం సుబ్రహ్మణ్యం షణ్ముఖనాథ సుబ్రహ్మణ్యం",
+        "en": "Subrahmanyam Subrahmanyam Shanmukhanaatha Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "షణ్ముఖనాథ సుబ్రహ్మణ్యం స్వామినాథ సుబ్రహ్మణ్యం",
+        "en": "Shanmukhanaatha Subrahmanyam Swaaminaatha Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "షణ్ముఖనాథ సుబ్రహ్మణ్యం స్వామినాథ సుబ్రహ్మణ్యం",
+        "en": "Shanmukhanaatha Subrahmanyam Swaaminaatha Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "శివ శివ శివ శివ సుబ్రహ్మణ్యం హర హర హర హర సుబ్రహ్మణ్యం",
+        "en": "Shiva Shiva Shiva Shiva Subrahmanyam, Hara Hara Hara Hara Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "శివ శివ శివ శివ సుబ్రహ్మణ్యం హర హర హర హర సుబ్రహ్మణ్యం",
+        "en": "Shiva Shiva Shiva Shiva Subrahmanyam, Hara Hara Hara Hara Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "హర హర హర సుబ్రహ్మణ్యం శివ శివ శివ శివ సుబ్రహ్మణ్యం",
+        "en": "Hara Hara Hara Subrahmanyam, Shiva Shiva Shiva Shiva Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "హర హర హర సుబ్రహ్మణ్యం శివ శివ శివ శివ సుబ్రహ్మణ్యం",
+        "en": "Hara Hara Hara Subrahmanyam, Shiva Shiva Shiva Shiva Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "శివ హర శివ హర సుబ్రహ్మణ్యం హర శివ హర శివ సుబ్రహ్మణ్యం",
+        "en": "Shiva Hara Shiva Hara Subrahmanyam, Hara Shiva Hara Shiva Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "శివ హర శివ హర సుబ్రహ్మణ్యం హర శివ హర శివ సుబ్రహ్మణ్యం",
+        "en": "Shiva Hara Shiva Hara Subrahmanyam, Hara Shiva Hara Shiva Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "హర శివ హర శివ సుబ్రహ్మణ్యం శివ హర శివ హర సుబ్రహ్మణ్యం",
+        "en": "Hara Shiva Hara Shiva Subrahmanyam, Shiva Hara Shiva Hara Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "హర శివ హర శివ సుబ్రహ్మణ్యం శివ హర శివ హర సుబ్రహ్మణ్యం",
+        "en": "Hara Shiva Hara Shiva Subrahmanyam, Shiva Hara Shiva Hara Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "సుబ్రహ్మణ్యం సుబ్రహ్మణ్యం షణ్ముఖనాథ సుబ్రహ్మణ్యం",
+        "en": "Subrahmanyam Subrahmanyam Shanmukhanaatha Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "సుబ్రహ్మణ్యం సుబ్రహ్మణ్యం షణ్ముఖనాథ సుబ్రహ్మణ్యం",
+        "en": "Subrahmanyam Subrahmanyam Shanmukhanaatha Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "షణ్ముఖనాథ సుబ్రహ్మణ్యం స్వామినాథ సుబ్రహ్మణ్యం",
+        "en": "Shanmukhanaatha Subrahmanyam Swaaminaatha Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "షణ్ముఖనాథ సుబ్రహ్మణ్యం స్వామినాథ సుబ్రహ్మణ్యం",
+        "en": "Shanmukhanaatha Subrahmanyam Swaaminaatha Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "ఉమామహేశ్వర కుమార గురవే పళని సుబ్రహ్మణ్యం",
+        "en": "Umaamaheshwara Kumaara Gurave Palani Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "హరభక్త జనప్రియ పంకజలోచన బాలసుబ్రహ్మణ్యం",
+        "en": "Harabhakta Janapriya Pankajalochana Baala Subrahmanyam",
+        "role": "lead"
+      },
+      {
+        "te": "ఉమామహేశ్వర కుమార గురవే పళని సుబ్రహ్మణ్యం",
+        "en": "Umaamaheshwara Kumaara Gurave Palani Subrahmanyam",
+        "role": "devotees"
+      },
+      {
+        "te": "హరభక్త జనప్రియ పంకజలోచన బాలసుబ్రహ్మణ్యం",
+        "en": "Harabhakta Janapriya Pankajalochana Baala Subrahmanyam",
+        "role": "devotees"
+      }
+    ],
+    "verses": [
+      {
+        "start": 0
+      },
+      {
+        "start": 3
+      },
+      {
+        "start": 7
+      },
+      {
+        "start": 11
+      },
+      {
+        "start": 14
+      },
+      {
+        "start": 18
+      },
+      {
+        "start": 22
+      },
+      {
+        "start": 25
+      },
+      {
+        "start": 29
+      },
+      {
+        "start": 32
+      },
+      {
+        "start": 36
+      },
+      {
+        "start": 38
+      },
+      {
+        "start": 40
+      },
+      {
+        "start": 42
+      },
+      {
+        "start": 44
+      },
+      {
+        "start": 48
+      }
+    ]
   }
 ]
